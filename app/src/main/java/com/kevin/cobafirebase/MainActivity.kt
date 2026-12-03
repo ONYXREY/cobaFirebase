@@ -23,10 +23,18 @@ class MainActivity : AppCompatActivity() {
             insets
         }
         val db = Firebase.firestore
+
         val etProvinsi = findViewById<EditText>(R.id.etProvinsi)
         val etIbuKota = findViewById<EditText>(R.id.etIbuKota)
         val btnSimpan = findViewById<Button>(R.id.btnSimpan)
         val lvData = findViewById<ListView>(R.id.lvData)
+
+        lvAdapter = ArrayAdapter<dtProvinsi> (
+            this,
+            android.R.layout.simple_list_item_1,
+            dataProvinsi
+        )
+
 
 
     }
