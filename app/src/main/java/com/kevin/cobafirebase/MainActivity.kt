@@ -1,6 +1,10 @@
 package com.kevin.cobafirebase
 
 import android.os.Bundle
+import android.widget.ArrayAdapter
+import android.widget.Button
+import android.widget.EditText
+import android.widget.ListView
 import androidx.activity.enableEdgeToEdge
 import androidx.appcompat.app.AppCompatActivity
 import androidx.core.view.ViewCompat
@@ -18,6 +22,15 @@ class MainActivity : AppCompatActivity() {
             v.setPadding(systemBars.left, systemBars.top, systemBars.right, systemBars.bottom)
             insets
         }
-            val db = Firebase.firestore
+        val db = Firebase.firestore
+        val etProvinsi = findViewById<EditText>(R.id.etProvinsi)
+        val etIbuKota = findViewById<EditText>(R.id.etIbuKota)
+        val btnSimpan = findViewById<Button>(R.id.btnSimpan)
+        val lvData = findViewById<ListView>(R.id.lvData)
+
+
     }
+    var dataProvinsi = ArrayList<dtProvinsi>()
+    lateinit var lvAdapter: ArrayAdapter<dtProvinsi>
+
 }
